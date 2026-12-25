@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- El título y la vista previa del enlace no cuentan la sorpresa. -->
+<title>Para Meli</title>
+<meta name="description" content="Tengo algo que contarte.">
+<meta property="og:title" content="Para Meli">
+<meta property="og:description" content="Tengo algo que contarte.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#11131a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='9' fill='%23f6b9a6'/></svg>">
+<link rel="preload" href="../fuentes/rosarivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../estilos.css">
+</head>
+<body>
+<main>
+
+  <!-- 1. Saludo -->
+  <section class="escena" style="--largo:260">
+    <div class="fijo">
+      <div class="luz" aria-hidden="true"></div>
+      <h1 class="texto grande arriba" data-ver="-1 0 .4 .55">Meli:</h1>
+      <p class="texto grande arriba" data-ver=".58 .72 .92 1">Tengo algo que contarte.</p>
+      <p class="pista" data-ver="-1 0 .08 .2">Baja despacito</p>
+    </div>
+  </section>
+
+  <!-- 2. Antes del sonido -->
+  <section class="escena" style="--largo:220">
+    <div class="fijo">
+      <p class="texto grande" data-ver=".05 .2 .4 .52">Hay un sonido que quiero que escuches.</p>
+      <p class="texto grande" data-ver=".55 .7 .9 1">Súbele el volumen.</p>
+    </div>
+  </section>
+
+  <!-- 3. Video de los latidos -->
+  <section class="escena" style="--largo:200">
+    <div class="fijo">
+      <div class="latidos">
+        <video id="video" src="../media/latidos.mp4" playsinline preload="metadata" loop></video>
+        <p class="falta">Aquí va el video de los latidos<br><small>media/latidos.mp4</small></p>
+        <button id="tocar" type="button"><span class="onda" aria-hidden="true"></span><span id="tocar-texto">Toca para escuchar</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. La noticia -->
+  <section class="escena" style="--largo:340">
+    <div class="fijo">
+      <p class="texto grande" data-ver=".04 .14 .26 .34">Es un corazoncito.</p>
+      <p class="texto grande" data-ver=".38 .48 .58 .66">Y su mamá&hellip;</p>
+      <p class="texto enorme" data-ver=".7 .82 .94 1">soy yo.</p>
+    </div>
+  </section>
+
+  <!-- 5. Ecografías: para agregar o quitar una, copien o borren un <figure>. -->
+  <section class="ecografias" aria-label="Ecografías">
+    <h2 class="texto-suelto">Voy a ser mamá. Mira:</h2>
+    <figure><img src="../media/eco-1.jpg" alt="Ecografía: los huesitos de una de sus extremidades"><p class="falta">Aquí va una ecografía<br><small>media/eco-1.jpg</small></p></figure>
+    <figure><img src="../media/eco-2.jpg" alt="Ecografía: su columna"><p class="falta">Aquí va una ecografía<br><small>media/eco-2.jpg</small></p></figure>
+    <figure><img src="../media/eco-3.jpg" alt="Ecografía: su cabecita y su cuerpo"><p class="falta">Aquí va una ecografía<br><small>media/eco-3.jpg</small></p></figure>
+  </section>
+
+  <!-- 6. Es una niña -->
+  <section class="escena" id="final" style="--largo:420">
+    <div class="fijo">
+      <p class="texto grande arriba" data-ver=".04 .12 .24 .3">Y falta lo mejor.</p>
+      <p class="texto grande arriba" data-ver=".34 .42 .52 .58">Es&hellip;</p>
+      <div class="luz" aria-hidden="true"></div>
+      <div class="amanecer">
+        <p class="texto enorme" data-ver=".74 .86 2 3">¡una niña!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Despedida -->
+  <section class="despedida">
+    <p>Meli, la familia crece.</p>
+    <p>Vas a ser tía de una niña.</p>
+    <p>Quería que lo supieras así: escuchando su corazón.</p>
+    <p class="firma">Con todo mi amor,<br>Yuli</p>
+  </section>
+
+</main>
+<script src="../pagina.js"></script>
+</body>
+</html>

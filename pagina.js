@@ -12,6 +12,8 @@ const marco = document.querySelector('.latidos');
 const amanecer = document.querySelector('.amanecer');
 const video = document.getElementById('video');
 const boton = document.getElementById('tocar');
+const textoBoton = document.getElementById('tocar-texto');
+const invitacion = textoBoton.textContent;
 
 function pintar() {
   const alto = innerHeight;
@@ -50,7 +52,7 @@ pintar();
 boton.addEventListener('click', () => { video.paused ? video.play().catch(() => {}) : video.pause(); });
 const estado = () => {
   marco.classList.toggle('sonando', !video.paused);
-  document.getElementById('tocar-texto').textContent = video.paused ? 'Toquen para escuchar' : 'Pausar';
+  textoBoton.textContent = video.paused ? invitacion : 'Pausar';
 };
 video.addEventListener('play', estado);
 video.addEventListener('pause', estado);
