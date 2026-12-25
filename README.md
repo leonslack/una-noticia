@@ -1,4 +1,4 @@
-# Para Nubia y Yeli
+# Para Nupy y Yeli
 
 Página que se va desvelando al bajar. Para verla, abran `index.html`.
 
